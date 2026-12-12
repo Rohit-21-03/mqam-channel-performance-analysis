@@ -1,0 +1,24 @@
+
+# Python cache files
+__pycache__/
+*.py[cod]
+
+# Virtual environment
+.venv/
+
+# Temporary VS Code Python runner file
+tempCodeRunnerFile.py
+
+# Environment variables / secrets
+.env
+.env.*
+
+# Editor settings (optional)
+.vscode/
+
+# System-generated files
+.DS_Store
+Thumbs.db
+
+# Log files
+*.log

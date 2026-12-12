@@ -1,0 +1,79 @@
+EC395 M-QAM simulation summary
+Seed: 20261021
+Target bits per Eb/N0 point: 200000
+Eb/N0 sweep (dB): 0, 2, 4, 6, 8, 10, 12, 14, 16, 18, 20, 22, 24, 26, 28, 30
+Modulations: 16-QAM, 64-QAM
+Channels: AWGN, flat Rayleigh with perfect CSI
+Unit average symbol energy; complex AWGN has variance N0, with N0=1/(k*Eb/N0_linear).
+Rayleigh channel coefficients are circular complex Gaussian with E[|h|^2]=1; receiver equalizes using the known h. Numerically singular fades use a zero symbol estimate to avoid unstable division.
+Zero-error BER values remain zero in CSV and are omitted from log-scale simulation curves.
+Points with zero observed errors: 16 of 64.
+The reference curves are numerical decision-region AWGN BER and numerical averaging over exponential Rayleigh channel power.
+The cited paper reports MATLAB, 100,000 information bits, 100,000 iterations per point, Eb/N0 ranges of 0-40 dB (AWGN) and 0-50 dB (Rayleigh); those settings differ from this run.
+The paper's AWGN noise scaling and perfect-CSI assumption are not fully specified, so this run is not an exact reproduction.
+
+Results:
+awgn     M=16 Eb/N0=   0 dB: 28390/200000 errors (BER=0.14195, reference=0.140982)
+awgn     M=16 Eb/N0=   2 dB: 19517/200000 errors (BER=0.097585, reference=0.0977419)
+awgn     M=16 Eb/N0=   4 dB: 11625/200000 errors (BER=0.058125, reference=0.0586237)
+awgn     M=16 Eb/N0=   6 dB: 5567/200000 errors (BER=0.027835, reference=0.0278713)
+awgn     M=16 Eb/N0=   8 dB: 1797/200000 errors (BER=0.008985, reference=0.00924721)
+awgn     M=16 Eb/N0=  10 dB: 325/200000 errors (BER=0.001625, reference=0.00175415)
+awgn     M=16 Eb/N0=  12 dB: 22/200000 errors (BER=0.00011, reference=0.000138659)
+awgn     M=16 Eb/N0=  14 dB: 0/200000 errors (BER=0, reference=2.76321e-06)
+awgn     M=16 Eb/N0=  16 dB: 0/200000 errors (BER=0, reference=6.2502e-09)
+awgn     M=16 Eb/N0=  18 dB: 0/200000 errors (BER=0, reference=4.52228e-13)
+awgn     M=16 Eb/N0=  20 dB: 0/200000 errors (BER=0, reference=9.36024e-20)
+awgn     M=16 Eb/N0=  22 dB: 0/200000 errors (BER=0, reference=5.15894e-30)
+awgn     M=16 Eb/N0=  24 dB: 0/200000 errors (BER=0, reference=3.2379e-46)
+awgn     M=16 Eb/N0=  26 dB: 0/200000 errors (BER=0, reference=7.73897e-72)
+awgn     M=16 Eb/N0=  28 dB: 0/200000 errors (BER=0, reference=2.18254e-112)
+awgn     M=16 Eb/N0=  30 dB: 0/200000 errors (BER=0, reference=1.34897e-176)
+awgn     M=64 Eb/N0=   0 dB: 39982/199998 errors (BER=0.199912, reference=0.199841)
+awgn     M=64 Eb/N0=   2 dB: 31495/199998 errors (BER=0.157477, reference=0.15697)
+awgn     M=64 Eb/N0=   4 dB: 23588/199998 errors (BER=0.117941, reference=0.118523)
+awgn     M=64 Eb/N0=   6 dB: 16832/199998 errors (BER=0.0841608, reference=0.0838168)
+awgn     M=64 Eb/N0=   8 dB: 10391/199998 errors (BER=0.0519555, reference=0.0523339)
+awgn     M=64 Eb/N0=  10 dB: 5219/199998 errors (BER=0.0260953, reference=0.0265327)
+awgn     M=64 Eb/N0=  12 dB: 1943/199998 errors (BER=0.0097151, reference=0.00972399)
+awgn     M=64 Eb/N0=  14 dB: 440/199998 errors (BER=0.00220002, reference=0.002154)
+awgn     M=64 Eb/N0=  16 dB: 38/199998 errors (BER=0.000190002, reference=0.000217174)
+awgn     M=64 Eb/N0=  18 dB: 0/199998 errors (BER=0, reference=6.35115e-06)
+awgn     M=64 Eb/N0=  20 dB: 0/199998 errors (BER=0, reference=2.63389e-08)
+awgn     M=64 Eb/N0=  22 dB: 0/199998 errors (BER=0, reference=4.97444e-12)
+awgn     M=64 Eb/N0=  24 dB: 0/199998 errors (BER=0, reference=4.03372e-18)
+awgn     M=64 Eb/N0=  26 dB: 0/199998 errors (BER=0, reference=2.46998e-27)
+awgn     M=64 Eb/N0=  28 dB: 0/199998 errors (BER=0, reference=7.03959e-42)
+awgn     M=64 Eb/N0=  30 dB: 0/199998 errors (BER=0, reference=7.11618e-65)
+rayleigh M=16 Eb/N0=   0 dB: 39250/200000 errors (BER=0.19625, reference=0.197574)
+rayleigh M=16 Eb/N0=   2 dB: 31244/200000 errors (BER=0.15622, reference=0.157044)
+rayleigh M=16 Eb/N0=   4 dB: 23935/200000 errors (BER=0.119675, reference=0.119877)
+rayleigh M=16 Eb/N0=   6 dB: 17683/200000 errors (BER=0.088415, reference=0.0878439)
+rayleigh M=16 Eb/N0=   8 dB: 12353/200000 errors (BER=0.061765, reference=0.0619877)
+rayleigh M=16 Eb/N0=  10 dB: 8341/200000 errors (BER=0.041705, reference=0.042371)
+rayleigh M=16 Eb/N0=  12 dB: 5593/200000 errors (BER=0.027965, reference=0.0282514)
+rayleigh M=16 Eb/N0=  14 dB: 3726/200000 errors (BER=0.01863, reference=0.0184975)
+rayleigh M=16 Eb/N0=  16 dB: 2423/200000 errors (BER=0.012115, reference=0.0119584)
+rayleigh M=16 Eb/N0=  18 dB: 1472/200000 errors (BER=0.00736, reference=0.00766502)
+rayleigh M=16 Eb/N0=  20 dB: 999/200000 errors (BER=0.004995, reference=0.00488545)
+rayleigh M=16 Eb/N0=  22 dB: 641/200000 errors (BER=0.003205, reference=0.00310246)
+rayleigh M=16 Eb/N0=  24 dB: 379/200000 errors (BER=0.001895, reference=0.00196556)
+rayleigh M=16 Eb/N0=  26 dB: 270/200000 errors (BER=0.00135, reference=0.00124341)
+rayleigh M=16 Eb/N0=  28 dB: 148/200000 errors (BER=0.00074, reference=0.000785827)
+rayleigh M=16 Eb/N0=  30 dB: 89/200000 errors (BER=0.000445, reference=0.000496338)
+rayleigh M=64 Eb/N0=   0 dB: 49305/199998 errors (BER=0.246527, reference=0.247063)
+rayleigh M=64 Eb/N0=   2 dB: 41658/199998 errors (BER=0.208292, reference=0.208893)
+rayleigh M=64 Eb/N0=   4 dB: 34695/199998 errors (BER=0.173477, reference=0.171542)
+rayleigh M=64 Eb/N0=   6 dB: 27181/199998 errors (BER=0.135906, reference=0.136229)
+rayleigh M=64 Eb/N0=   8 dB: 20959/199998 errors (BER=0.104796, reference=0.104215)
+rayleigh M=64 Eb/N0=  10 dB: 15057/199998 errors (BER=0.0752858, reference=0.0766796)
+rayleigh M=64 Eb/N0=  12 dB: 10746/199998 errors (BER=0.0537305, reference=0.0543649)
+rayleigh M=64 Eb/N0=  14 dB: 7573/199998 errors (BER=0.0378654, reference=0.0373235)
+rayleigh M=64 Eb/N0=  16 dB: 5018/199998 errors (BER=0.0250903, reference=0.0249749)
+rayleigh M=64 Eb/N0=  18 dB: 3178/199998 errors (BER=0.0158902, reference=0.0163958)
+rayleigh M=64 Eb/N0=  20 dB: 2107/199998 errors (BER=0.0105351, reference=0.0106196)
+rayleigh M=64 Eb/N0=  22 dB: 1457/199998 errors (BER=0.00728507, reference=0.00681556)
+rayleigh M=64 Eb/N0=  24 dB: 891/199998 errors (BER=0.00445504, reference=0.00434768)
+rayleigh M=64 Eb/N0=  26 dB: 499/199998 errors (BER=0.00249502, reference=0.00276245)
+rayleigh M=64 Eb/N0=  28 dB: 352/199998 errors (BER=0.00176002, reference=0.00175076)
+rayleigh M=64 Eb/N0=  30 dB: 254/199998 errors (BER=0.00127001, reference=0.00110778)
